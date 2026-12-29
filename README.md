@@ -1,9 +1,9 @@
 <p>
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/dark.jpg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/light.jpg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg">
-    <img src="./assets/light.svg" width="100%" alt="Yuetao He · kudoumoon — an orange survey flag above a moving grid of snow-covered ridges">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/lake-night.jpg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/lake-day.jpg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/lake-night.svg">
+    <img src="./assets/lake-day.svg" width="100%" alt="Yuetao He · kudoumoon — an orange flag above a mountain lake, with mist along the far shore and light shimmering on the water">
   </picture>
 </p>
 

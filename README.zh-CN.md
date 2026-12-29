@@ -1,9 +1,9 @@
 <p>
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/dark.jpg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/light.jpg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg">
-    <img src="./assets/light.svg" width="100%" alt="Yuetao He · kudoumoon，雪山前的橙色测量旗与起伏的点阵山脊">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/lake-night.jpg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/lake-day.jpg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/lake-night.svg">
+    <img src="./assets/lake-day.svg" width="100%" alt="Yuetao He · kudoumoon，雪山下的橙旗、远岸的薄雾与湖面上的粼粼波光">
   </picture>
 </p>
 
