@@ -11,7 +11,7 @@
 
 I study **spatial memory in video world models** as a computer science undergraduate at Xinjiang University. &nbsp; [中文](./README.zh-CN.md)
 
-You turn around. Is there a wall behind you, or an open doorway? In [**LECS**](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/main/README.en.md), I test what an agent needs to remember to take a safe step back.
+Is there a wall behind you or an open doorway? In [**LECS**](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/main/README.en.md), I test what an agent must remember to step back safely.
 
 **How did two methods agree on all 384 decisions and still miss 8 unsafe paths?**
 

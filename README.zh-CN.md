@@ -11,7 +11,7 @@
 
 我是新疆大学计算机科学与技术专业的本科生，研究**视频世界模型中的空间记忆**。&nbsp; [English](./README.md)
 
-转过身后，你还记得背后是一堵墙，还是一扇敞开的门吗？我在 [**LECS**](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety) 中研究智能体要记住哪些细节，才能判断能否安全地后退一步。
+你身后是一堵墙，还是一扇敞开的门？我在 [**LECS**](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety) 中研究智能体需要记住哪些细节，才能安全地后退一步。
 
 **384 次判断完全一致，为什么仍然漏掉了 8 条危险路径？**
 
